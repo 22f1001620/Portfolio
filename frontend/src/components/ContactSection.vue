@@ -34,7 +34,7 @@
 
 import SectionTitle from "./SectionTitle.vue"
 import ContactInfo from "./ContactInfo.vue"
-import ContactForm from "./ContactForm.vue"
+import ContactForm from "./Contactform.vue"
 
 </script>
 
